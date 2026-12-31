@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up Form</title>
+    <link rel="shortcut icon" href="./images/istockphoto.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <div class="image-div">
+        
+        </div>
+        <div class="form-div">
+            <div class="heading">
+                <h1>Register to start your coding journy with us</h1>
+            </div>
+            <div class="form-container">
+                <form id="signup-form">
+                    <div>
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="first-name" required minlength="3">
+                    </div>
+                    <div>
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="last-name" required minlength="4"> 
+                    </div>
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required  pattern="[0-9]{10}">
+                    </div>
+                    <div>
+                        <label for="password">Enter Password</label>
+                        <input type="password" id="password" name="password" required minlength="8">
+                    </div>
+                    <div>
+                        <label for="confirm-pwd">Confirm Password</label>
+                        <input type="password" id="confirm-pwd" name="confirm-pwd" required minlength="8">
+                    </div> 
+                </form>
+               
+            </div>
+            <div class="signup-btn">
+                 <button type="submit" class="submit-btn" form="signup-form">Register</button>
+                <p>Alrady have an account ? <a href="#">Log in</a>.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
